@@ -7,7 +7,7 @@ My focus is on breaking Swift out of Apple’s walled garden by building the fou
 
 ### Core Projects & Ecosystem Contributions
 #### [amethystsoft](https://github.com/amethystsoft) (The name I publish under)
-- **[Amethyst Vein](https://github.com/amethystsoft/vein.git):**: A cross-platform, declarative database framework, supporting encryption, inspired by SwiftData. Built from the ground up for non-Apple (and Apple) platforms.
+- **[Amethyst Vein](https://github.com/amethystsoft/vein.git):** A cross-platform, declarative database framework, supporting encryption, inspired by SwiftData. Built from the ground up for non-Apple (and Apple) platforms.
 - **[KeyringAccess](https://amethystsoft/keyringaccess.git):** KeychainAccess-like secure credential management for linux via the SecretService API.
 
 #### Ecosystem Contributions
@@ -16,7 +16,7 @@ My focus is on breaking Swift out of Apple’s walled garden by building the fou
 ---
 
 ### What I’m building next
-I am currently shipping **Vein 1.2** and soon starting to work on architecting a **cross-platform, end-to-end encrypted data synchronization engine** for Vein. If you or your team need seamless, secure data syncing across operating systems in Swift, let’s connect.
+I am currently working on **Vein 1.4** and soon starting to work on architecting a **cross-platform, end-to-end encrypted data synchronization engine** for Vein. If you or your team need seamless, secure data syncing across operating systems in Swift, let’s connect.
 
 ---
 
