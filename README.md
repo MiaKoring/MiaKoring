@@ -1,7 +1,7 @@
 ### Hi, I’m Mia 👋
 I’m a software engineer based in Germany specializing in **cross-platform Swift development, data sovereignty and software security**.
 
-My focus is on breaking Swift out of Apple’s walled garden by building the foundational databse, security and infrastructure tools needed to run Swift Apps natively on Windows, Linux and Android. Swift is so much more than just Apple.
+My focus is on breaking Swift out of Apple’s walled garden by building the foundational database, security and infrastructure tools needed to run Swift Apps natively on Windows, Linux and Android. Swift is so much more than just Apple.
 
 ---
 
